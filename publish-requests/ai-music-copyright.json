@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RELAW-104",
+  "slug": "ai-music-copyright",
+  "parent_map": "world/relaw/digital",
+  "cover": "assets/relaw/ai-music-copyright-cover.webp",
+  "marker": "RELAW_104_AI_MUSIC_COPYRIGHT_20261208_V1",
+  "job_id": "RELAW-104-AI-MUSIC-COPYRIGHT-20261208-001"
+}
