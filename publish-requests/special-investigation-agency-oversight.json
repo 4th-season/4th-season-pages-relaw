@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RELAW-106",
+  "slug": "special-investigation-agency-oversight",
+  "parent_map": "world/relaw/crime-dispute",
+  "cover": "assets/relaw/special-investigation-agency-oversight-cover.webp",
+  "marker": "RELAW_106_INVESTIGATION_AGENCY_20261215_V1",
+  "job_id": "RELAW-106-SPECIAL-INVESTIGATION-AGENCY-OVERSIGHT-20261215-001"
+}
