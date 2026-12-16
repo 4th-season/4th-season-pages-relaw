@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-HOT05-EMBRYO-GENE-EDITING",
+  "slug": "embryo-gene-editing-law",
+  "parent_map": "world/relaw/family-medical",
+  "cover": "assets/relaw/revisions/embryo-gene-editing-law/RELAW-HOT05-EMBRYO-GENE-EDITING-R3-20261216-001/cover.webp",
+  "marker": "RELAW_HOT05_EMBRYO_GENE_EDITING_R3_20261216",
+  "job_id": "RELAW-HOT05-EMBRYO-GENE-EDITING-R3-20261216-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "df942777e4c344b44c0178a783706154fccdeb66",
+    "registry_snapshot_sha_for_audit": "0a3a478c373772d8a701d0bcf153ea07aba0ceca",
+    "locked": {
+      "article_id": "RELAW-HOT05-EMBRYO-GENE-EDITING",
+      "canonical_path": "/embryo-gene-editing-law",
+      "physical_path": "embryo-gene-editing-law.html",
+      "parent_map": "world/relaw/family-medical"
+    }
+  },
+  "content": {
+    "html": "revisions/embryo-gene-editing-law/RELAW-HOT05-EMBRYO-GENE-EDITING-R3-20261216-001.html",
+    "html_sha256": "76b69f7c3b5ed5f099b32b91688f6b6966128a96208ef5de70c465fcb6e99b5a",
+    "h1": "배아 유전자 편집은 연구와 출산에서 법적으로 무엇이 다른가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/embryo-gene-editing-law/RELAW-HOT05-EMBRYO-GENE-EDITING-R3-20261216-001/cover.webp",
+        "sha256": "07f5db69805837bc094bfd1f74611fcd33991e6e6e24899a9975a14b67e39913",
+        "bytes": 3818
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
