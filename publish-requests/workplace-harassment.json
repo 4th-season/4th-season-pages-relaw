@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-003",
+  "slug": "workplace-harassment",
+  "parent_map": "world/relaw/work",
+  "cover": "assets/relaw/revisions/workplace-harassment/RELAW-003-WORKPLACE-HARASSMENT-R3-20261220-001/cover.webp",
+  "marker": "RELAW_003_WORKPLACE_HARASSMENT_R3_20261220",
+  "job_id": "RELAW-003-WORKPLACE-HARASSMENT-R3-20261220-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "f138421dc2fe2a0150a7ee50233d11a484f61979",
+    "registry_snapshot_sha_for_audit": "e1c3b555dabb29f352eeee04c08a14ddba00f3a9",
+    "locked": {
+      "article_id": "RELAW-003",
+      "canonical_path": "/workplace-harassment",
+      "physical_path": "workplace-harassment.html",
+      "parent_map": "world/relaw/work"
+    }
+  },
+  "content": {
+    "html": "revisions/workplace-harassment/RELAW-003-WORKPLACE-HARASSMENT-R3-20261220-001.html",
+    "html_sha256": "e32d1ba4ea5297640e4ef4887db6a849f771d9ead1df2d5e6cbe9dde57f18788",
+    "h1": "싫은 상사와 힘든 업무가 모두 괴롭힘은 아닙니다. 하지만 업무라는 이름이 모든 행동을 정당화하지도 않습니다",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/workplace-harassment/RELAW-003-WORKPLACE-HARASSMENT-R3-20261220-001/cover.webp",
+        "sha256": "fdcb7e792f921a60a04f1053f95db0906e8baea2c3faaa8e998825984783c1d6",
+        "bytes": 34448
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
