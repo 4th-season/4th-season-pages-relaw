@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-017",
+  "slug": "photo-video-portrait-rights",
+  "parent_map": "world/relaw/digital",
+  "cover": "assets/relaw/revisions/photo-video-portrait-rights/RELAW-017-PHOTO-VIDEO-PORTRAIT-R3-20261216-001/cover.webp",
+  "marker": "RELAW_017_PHOTO_VIDEO_PORTRAIT_R3_20261216",
+  "job_id": "RELAW-017-PHOTO-VIDEO-PORTRAIT-R3-20261216-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "313b9398c7e72c81e5adc4a034dbb9d877d4c64c",
+    "registry_snapshot_sha_for_audit": "0a3a478c373772d8a701d0bcf153ea07aba0ceca",
+    "locked": {
+      "article_id": "RELAW-017",
+      "canonical_path": "/photo-video-portrait-rights",
+      "physical_path": "photo-video-portrait-rights.html",
+      "parent_map": "world/relaw/digital"
+    }
+  },
+  "content": {
+    "html": "revisions/photo-video-portrait-rights/RELAW-017-PHOTO-VIDEO-PORTRAIT-R3-20261216-001.html",
+    "html_sha256": "fa311c4f58b523c504fe1b65c09615edeb29e4daf0f3a347533f07682cc7675a",
+    "h1": "사진·영상 촬영과 초상권",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/photo-video-portrait-rights/RELAW-017-PHOTO-VIDEO-PORTRAIT-R3-20261216-001/cover.webp",
+        "sha256": "b0465a2466b0f64884f82f8c3957d28d138fb5f46a61456da149c3cffd953bef",
+        "bytes": 21228
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}

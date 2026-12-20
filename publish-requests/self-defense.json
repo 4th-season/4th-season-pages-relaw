@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-007",
+  "slug": "self-defense",
+  "parent_map": "world/relaw/crime-dispute",
+  "cover": "assets/relaw/revisions/self-defense/RELAW-007-SELF-DEFENSE-R3-20261220-001/cover.webp",
+  "marker": "RELAW_007_SELF_DEFENSE_R3_20261220",
+  "job_id": "RELAW-007-SELF-DEFENSE-R3-20261220-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "36f9217a2301bb00c379dbfe96c60f05182972e0",
+    "registry_snapshot_sha_for_audit": "e1c3b555dabb29f352eeee04c08a14ddba00f3a9",
+    "locked": {
+      "article_id": "RELAW-007",
+      "canonical_path": "/self-defense",
+      "physical_path": "self-defense.html",
+      "parent_map": "world/relaw/crime-dispute"
+    }
+  },
+  "content": {
+    "html": "revisions/self-defense/RELAW-007-SELF-DEFENSE-R3-20261220-001.html",
+    "html_sha256": "fefeb4a03c4a9e19b3826a0bb1ac82b45b11e26cec6d935f1baec8259eacbae1",
+    "h1": "상대가 먼저 때렸다면, 내가 되받아친 순간부터도 계속 ‘방어’일까",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/self-defense/RELAW-007-SELF-DEFENSE-R3-20261220-001/cover.webp",
+        "sha256": "69978e07444e3cca309c946494a5b4efe006df7a12f1d1a431b63324a6906f34",
+        "bytes": 32606
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
