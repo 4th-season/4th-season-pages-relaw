@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-023",
+  "slug": "parking-lot-accident-road-law",
+  "parent_map": "world/relaw/traffic-accident",
+  "cover": "assets/relaw/revisions/parking-lot-accident-road-law/RELAW-023-PARKING-LOT-ROAD-R3-20261221-001/cover.webp",
+  "marker": "RELAW_023_PARKING_LOT_ROAD_R3_20261221",
+  "job_id": "RELAW-023-PARKING-LOT-ROAD-R3-20261221-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "811a30a26bd63b027c4abe0f6bc11e0c25619263",
+    "registry_snapshot_sha_for_audit": "8d8a0d57221df4f0e70dfaec556ded9ab79d21bd",
+    "locked": {
+      "article_id": "RELAW-023",
+      "canonical_path": "/parking-lot-accident-road-law",
+      "physical_path": "parking-lot-accident-road-law.html",
+      "parent_map": "world/relaw/traffic-accident"
+    }
+  },
+  "content": {
+    "html": "revisions/parking-lot-accident-road-law/RELAW-023-PARKING-LOT-ROAD-R3-20261221-001.html",
+    "html_sha256": "86b01c3658245dabd54eb0ff9b24499633a0eb49b726f7e9f56f02422181dcc4",
+    "h1": "주차장은 언제 도로가 되는가 — 아파트·상가 주차장의 도로성 판단",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/parking-lot-accident-road-law/RELAW-023-PARKING-LOT-ROAD-R3-20261221-001/cover.webp",
+        "sha256": "84415815c6b27dc90f372ccb8963cfed47a93c41ace6575c18dd80d32ec8c695",
+        "bytes": 32978
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
