@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-018",
+  "slug": "deepfake-illegal-synthetic-media",
+  "parent_map": "world/relaw/digital",
+  "cover": "assets/relaw/revisions/deepfake-illegal-synthetic-media/RELAW-018-DEEPFAKE-R3-20261221-001/cover.webp",
+  "marker": "RELAW_018_DEEPFAKE_R3_20261221",
+  "job_id": "RELAW-018-DEEPFAKE-R3-20261221-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "57fbf75481cf7d0560dbc14d451dab7d01f93fdc",
+    "registry_snapshot_sha_for_audit": "f409f7cce2d67ed0543d645587302b22e7291aba",
+    "locked": {
+      "article_id": "RELAW-018",
+      "canonical_path": "/deepfake-illegal-synthetic-media",
+      "physical_path": "deepfake-illegal-synthetic-media.html",
+      "parent_map": "world/relaw/digital"
+    }
+  },
+  "content": {
+    "html": "revisions/deepfake-illegal-synthetic-media/RELAW-018-DEEPFAKE-R3-20261221-001.html",
+    "html_sha256": "4fb593c978f883ce859a1019ec186051df574b720110250608a5a2d82cb08547",
+    "h1": "딥페이크·불법합성물",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/deepfake-illegal-synthetic-media/RELAW-018-DEEPFAKE-R3-20261221-001/cover.webp",
+        "sha256": "e55052c10964d6447d093823b220b2ac7c95beca9310d10eb23a24c166682147",
+        "bytes": 31548
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
