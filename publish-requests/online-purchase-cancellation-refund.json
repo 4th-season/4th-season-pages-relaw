@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-012",
+  "slug": "online-purchase-cancellation-refund",
+  "parent_map": "world/relaw/contracts",
+  "cover": "assets/relaw/revisions/online-purchase-cancellation-refund/RELAW-012-ONLINE-PURCHASE-REFUND-R3-20261221-001/cover.webp",
+  "marker": "RELAW_012_ONLINE_PURCHASE_REFUND_R3_20261221",
+  "job_id": "RELAW-012-ONLINE-PURCHASE-REFUND-R3-20261221-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "1bd86f6c27c598e93cc8c01fefb926ccaa95822a",
+    "registry_snapshot_sha_for_audit": "8d8a0d57221df4f0e70dfaec556ded9ab79d21bd",
+    "locked": {
+      "article_id": "RELAW-012",
+      "canonical_path": "/online-purchase-cancellation-refund",
+      "physical_path": "online-purchase-cancellation-refund.html",
+      "parent_map": "world/relaw/contracts"
+    }
+  },
+  "content": {
+    "html": "revisions/online-purchase-cancellation-refund/RELAW-012-ONLINE-PURCHASE-REFUND-R3-20261221-001.html",
+    "html_sha256": "d07ffdd6e9c857b7865df0a771a6578877da693f85131f8bf29873030ab97473",
+    "h1": "온라인 쇼핑의 ‘7일 환불’은 언제 되고, 언제 제한될까",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/online-purchase-cancellation-refund/RELAW-012-ONLINE-PURCHASE-REFUND-R3-20261221-001/cover.webp",
+        "sha256": "a89016343ad1d4c319b19d41451a89874f4d873378abef911543925c1d1f873e",
+        "bytes": 33270
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
