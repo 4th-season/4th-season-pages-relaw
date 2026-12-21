@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-005",
+  "slug": "unpaid-wages",
+  "parent_map": "world/relaw/work",
+  "cover": "assets/relaw/revisions/unpaid-wages/RELAW-005-UNPAID-WAGES-R3-20261221-001/cover.webp",
+  "marker": "RELAW_005_UNPAID_WAGES_R3_20261221",
+  "job_id": "RELAW-005-UNPAID-WAGES-R3-20261221-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "1fb25bac69ce9ad62fce04700740bb546b0656bd",
+    "registry_snapshot_sha_for_audit": "8d8a0d57221df4f0e70dfaec556ded9ab79d21bd",
+    "locked": {
+      "article_id": "RELAW-005",
+      "canonical_path": "/unpaid-wages",
+      "physical_path": "unpaid-wages.html",
+      "parent_map": "world/relaw/work"
+    }
+  },
+  "content": {
+    "html": "revisions/unpaid-wages/RELAW-005-UNPAID-WAGES-R3-20261221-001.html",
+    "html_sha256": "a5fd805c7a30ef46eeb7dd6e43b3ebe7027f31ec1ca58afa453abda4d88f2179",
+    "h1": "일했는데 돈을 못 받았다면, 무엇부터 확인하고 어디에 요구해야 할까",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/unpaid-wages/RELAW-005-UNPAID-WAGES-R3-20261221-001/cover.webp",
+        "sha256": "c7e9126236e8fe381e4a08350a8155f54b27ae3503e990f1876ba0d9b410b30c",
+        "bytes": 31006
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
