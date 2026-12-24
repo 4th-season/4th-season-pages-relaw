@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-002",
+  "slug": "juvenile-offender-under-14",
+  "parent_map": "world/relaw/school-youth",
+  "cover": "assets/relaw/revisions/juvenile-offender-under-14/RELAW-002-JUVENILE-R3-20261224-001/cover.webp",
+  "marker": "RELAW_002_JUVENILE_R3_20261224",
+  "job_id": "RELAW-002-JUVENILE-R3-20261224-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "46f80f719ec3f6cf38dc7c7bee2107a5785fe809",
+    "registry_snapshot_sha_for_audit": "8dc34ff9d9082953f37beeb29ea63f1fd89dc307",
+    "locked": {
+      "article_id": "RELAW-002",
+      "canonical_path": "/juvenile-offender-under-14",
+      "physical_path": "juvenile-offender-under-14.html",
+      "parent_map": "world/relaw/school-youth"
+    }
+  },
+  "content": {
+    "html": "revisions/juvenile-offender-under-14/RELAW-002-JUVENILE-R3-20261224-001.html",
+    "html_sha256": "d3bc7cd947a59c94cfc75d97ea3cce10f182cb07d7ce379624c8a40013fe423c",
+    "h1": "촉법소년은 형사처벌을 받지 않지만, 법 밖에 있는 것은 아닙니다",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/juvenile-offender-under-14/RELAW-002-JUVENILE-R3-20261224-001/cover.webp",
+        "sha256": "2a54c20a00a614461b8e27783e0b1bcdbeabad7f1e1723d742b3ab72c4420060",
+        "bytes": 32142
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
