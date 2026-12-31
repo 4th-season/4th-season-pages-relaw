@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RELAW-025",
+  "slug": "surrogate-life-sustaining-treatment",
+  "parent_map": "world/relaw/family-medical",
+  "cover": "assets/relaw/revisions/surrogate-life-sustaining-treatment/RELAW-025-FAMILY-LST-R3-20261231-001/cover.webp",
+  "marker": "RELAW_025_FAMILY_LST_R3_20261231",
+  "job_id": "RELAW-025-FAMILY-LST-R3-20261231-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "da1f675023e24ebeb29bb5e42dbf8997b6a483c5",
+    "registry_snapshot_sha_for_audit": "ecb785dfe6cf0597713a75735944a23585408dfc",
+    "locked": {
+      "article_id": "RELAW-025",
+      "canonical_path": "/surrogate-life-sustaining-treatment",
+      "physical_path": "surrogate-life-sustaining-treatment.html",
+      "parent_map": "world/relaw/family-medical"
+    }
+  },
+  "content": {
+    "html": "revisions/surrogate-life-sustaining-treatment/RELAW-025-FAMILY-LST-R3-20261231-001.html",
+    "html_sha256": "f5a30293e874d6f6f4a7f3f340500f880131728887db9fcf055902c15fcbfe5a",
+    "h1": "가족의 연명의료 결정",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/surrogate-life-sustaining-treatment/RELAW-025-FAMILY-LST-R3-20261231-001/cover.webp",
+        "sha256": "5500e4dd8c25b51429eb69c6c358b02f2cefe3f26f09869369572cd05ce4c879",
+        "bytes": 33328
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
