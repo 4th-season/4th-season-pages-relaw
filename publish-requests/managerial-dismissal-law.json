@@ -1,0 +1,45 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "MANAGERIAL-DISMISSAL-LAW",
+  "slug": "managerial-dismissal-law",
+  "parent_map": "world/relaw/work",
+  "cover": "assets/relaw/revisions/managerial-dismissal-law/RELAW-MANAGERIAL-DISMISSAL-R3-20270101-001/cover.webp",
+  "marker": "RELAW_MANAGERIAL_DISMISSAL_R3_20270101",
+  "job_id": "RELAW-MANAGERIAL-DISMISSAL-R3-20270101-001",
+  "source_repo": "4th-season/4th-season-pages-relaw",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "03c9330e39f192b49eb8426a5253fb5a874a5cb7",
+    "registry_snapshot_sha_for_audit": "c758eb10abe0cbe75b64f82ccb01c0102310ace8",
+    "locked": {
+      "article_id": "MANAGERIAL-DISMISSAL-LAW",
+      "canonical_path": "/managerial-dismissal-law",
+      "physical_path": "managerial-dismissal-law.html",
+      "parent_map": "world/relaw/work"
+    }
+  },
+  "content": {
+    "html": "revisions/managerial-dismissal-law/RELAW-MANAGERIAL-DISMISSAL-R3-20270101-001.html",
+    "html_sha256": "a68514878e81c67ba6383a57223fa87003f3a759071b7477a90115fd892ff67e",
+    "h1": "회사가 어렵다면 ‘성과가 낮은 사람부터’ 해고해도 될까",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/relaw/revisions/managerial-dismissal-law/RELAW-MANAGERIAL-DISMISSAL-R3-20270101-001/cover.webp",
+        "sha256": "90f35eb413e75fda2c6a5c5230b739db7f2feb1120a65dac070bd423cee25afd",
+        "bytes": 29704
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
